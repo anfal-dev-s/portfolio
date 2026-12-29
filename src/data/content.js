@@ -6,6 +6,8 @@ export const profile = {
     { label: 'GitHub', url: 'https://github.com/anfal-dev-s' },
     { label: 'LinkedIn', url: 'https://linkedin.com/in/anfal-saidi-9482a744a/' },
     { label: 'Instagram', url: 'https://www.instagram.com/_anfal._/' },
+    { label: 'Telegram', url: 'https://t.me/anfal20005' },
+    { label: 'WhatsApp', url: 'https://wa.me/213792510749' },
   ],
 }
 export const nav = [

@@ -20,10 +20,25 @@ const InstagramIcon = () => (
   </svg>
 )
 
+const TelegramIcon = () => (
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+    <path d="m22.05 2.95-19.15 7.4c-1.3.51-1.29 1.24-.24 1.56l4.92 1.54 1.9 5.82c.23.64.12.89.79.89.52 0 .75-.24 1.04-.52l2.4-2.34 4.99 3.68c.92.5 1.58.24 1.81-.85L23.4 4.4c.34-1.35-.52-1.97-1.35-1.45ZM8.32 13.12l10.85-6.84c.54-.33 1.05-.15.64.22l-8.93 8.6-.34 3.3-2.22-5.28Z" />
+  </svg>
+)
+
+const WhatsAppIcon = () => (
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.45L3 20l.98-4.75A8.5 8.5 0 1 1 20.5 11.6Z" />
+    <path d="M8.25 7.9c.2-.45.45-.46.72-.47h.6c.19 0 .42.07.53.36l.8 1.94c.1.23.08.45-.06.64l-.58.73c-.16.19-.13.38-.02.57.5.84 1.22 1.55 2.06 2.04.2.12.39.14.57-.04l.8-.77c.19-.18.39-.2.63-.1l1.8.85c.25.12.4.18.46.32.07.14.07.83-.25 1.43-.32.6-1.22 1.06-1.7 1.12-.43.05-.98.08-1.58-.11-.36-.12-.82-.27-1.42-.53-2.5-1.08-4.12-3.62-4.24-3.79-.12-.17-1.02-1.35-1.02-2.57 0-1.22.64-1.81.87-2.06Z" />
+  </svg>
+)
+
 const socialIcons = {
   GitHub: GitHubIcon,
   LinkedIn: LinkedInIcon,
   Instagram: InstagramIcon,
+  Telegram: TelegramIcon,
+  WhatsApp: WhatsAppIcon,
 }
 
 export const ExternalLink = ({ href, children, iconOnly = false }) => (
