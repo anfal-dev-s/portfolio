@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="View and download Anfal Saidi's CV." />
+  <title>Anfal Saidi | CV</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Sora", system-ui, sans-serif;
+      color: #33181c;
+      background: #eaece4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 86% 9%, rgb(221 217 201 / 78%), transparent 34rem),
+        radial-gradient(ellipse at 8% 62%, rgb(111 95 77 / 16%), transparent 32rem),
+        linear-gradient(145deg, #f6f5ef, #eaece4 58%, #ddd9c9);
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 1.25rem;
+      border-bottom: 1px solid rgb(51 24 28 / 15%);
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.15rem, 3vw, 1.45rem);
+      letter-spacing: -.02em;
+    }
+    a {
+      color: #594b40;
+      text-decoration: none;
+      transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease;
+    }
+    a:hover { color: #33181c; }
+    .back {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      gap: .4rem;
+      border: 1px solid rgb(111 95 77 / 22%);
+      border-radius: 9999px;
+      padding: 0 .9rem;
+      background: linear-gradient(145deg, #f6f5ef, #ddd9c9);
+      box-shadow: 4px 5px 12px rgb(51 24 28 / 10%), inset 1px 1px 0 rgb(255 255 255 / 80%);
+    }
+    .back:hover {
+      border-color: #33181c;
+      background: #eaece4;
+      transform: translateX(-2px);
+    }
+    .download {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #33181c;
+      border-radius: 9999px;
+      padding: 0 1.1rem;
+      color: #eaece4;
+      background: linear-gradient(145deg, #49262b, #33181c);
+      font-weight: 700;
+      box-shadow: 6px 8px 16px rgb(51 24 28 / 19%), inset 1px 1px 0 rgb(255 255 255 / 14%);
+    }
+    .download:hover {
+      color: #eaece4;
+      background: #49262b;
+      transform: translateY(-2px);
+    }
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 1.25rem 1.25rem 1.5rem;
+    }
+    iframe {
+      display: block;
+      width: 100%;
+      height: calc(100vh - 7.75rem);
+      min-height: 620px;
+      border: 1px solid rgb(255 255 255 / 84%);
+      border-radius: 1.5rem;
+      background: #f4f1e9;
+      box-shadow: 12px 16px 36px rgb(51 24 28 / 12%), -7px -7px 22px rgb(255 255 255 / 76%);
+    }
+    .fallback {
+      color: #594b40;
+      font-size: .85rem;
+      text-align: center;
+    }
+    .fallback a { color: #33181c; text-decoration: underline; text-underline-offset: .2rem; }
+    :focus-visible { outline: 3px solid #33181c; outline-offset: 3px; }
+    @media (max-width: 600px) {
+      header {
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      h1 {
+        width: 100%;
+        order: 3;
+        text-align: center;
+      }
+      main { padding: .75rem; }
+      iframe {
+        height: calc(100vh - 9.5rem);
+        min-height: 480px;
+        border-radius: .85rem;
+      }
+      .back, .download { font-size: .78rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="./#home">← Back</a>
+    <h1>Anfal Saidi · CV</h1>
+    <a class="download" href="./Anfal_Saidi_CV.pdf" download="Anfal_Saidi_CV.pdf">Download PDF</a>
+  </header>
+  <main>
+    <iframe title="Anfal Saidi CV preview" src="./Anfal_Saidi_CV.pdf#view=FitH">
+      <p class="fallback">Your browser cannot preview this PDF. <a href="./Anfal_Saidi_CV.pdf" download>Download the CV</a>.</p>
+    </iframe>
+    <p class="fallback">Need a copy? <a href="./Anfal_Saidi_CV.pdf" download>Download the CV as PDF</a>.</p>
+  </main>
+</body>
+</html>

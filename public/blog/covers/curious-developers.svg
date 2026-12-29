@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="105" y1="24" x2="1097" y2="657" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAECE4"/><stop offset="1" stop-color="#DDD9C9"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="485" y1="187" x2="721" y2="433" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#796954"/><stop offset="1" stop-color="#49382F"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="550" y1="268" x2="650" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAECE4"/><stop offset="1" stop-color="#DDD9C9"/>
+    </linearGradient>
+    <filter id="shadow" x="230" y="90" width="750" height="515" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dy="15"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <ellipse cx="190" cy="588" rx="262" ry="144" fill="#EAECE4" fill-opacity=".05"/>
+  <ellipse cx="1052" cy="95" rx="228" ry="141" fill="#D4C7B3" fill-opacity=".3"/>
+  <circle cx="600" cy="317" r="225" stroke="#DDD9C9" stroke-opacity=".27" stroke-width="2"/>
+  <ellipse cx="600" cy="317" rx="315" ry="119" transform="rotate(-27 600 317)" stroke="#DDD9C9" stroke-opacity=".43" stroke-width="3"/>
+  <ellipse cx="600" cy="317" rx="315" ry="119" transform="rotate(28 600 317)" stroke="#DDD9C9" stroke-opacity=".32" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <circle cx="600" cy="317" r="139" fill="url(#orb)" stroke="#EAECE4" stroke-width="5"/>
+    <circle cx="600" cy="317" r="105" stroke="#DDD9C9" stroke-width="2"/>
+    <circle cx="600" cy="317" r="77" fill="url(#clay)"/>
+    <path d="m582 287-29 30 29 30m36-60 29 30-29 30m-10-73-20 87" stroke="#33181C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="259" y="126" width="92" height="92" rx="29" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="4"/>
+    <path d="M281 157h47m-47 18h36m-36 18h24" stroke="#EAECE4" stroke-width="6" stroke-linecap="round"/>
+    <rect x="851" y="145" width="92" height="92" rx="29" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="4"/>
+    <circle cx="897" cy="177" r="12" stroke="#EAECE4" stroke-width="4"/><path d="M875 211c5-18 39-18 44 0" stroke="#EAECE4" stroke-width="4" stroke-linecap="round"/>
+    <rect x="839" y="426" width="96" height="96" rx="30" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="4"/>
+    <path d="m865 475 16 16 29-34" stroke="#EAECE4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="263" y="428" width="92" height="92" rx="29" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="4"/>
+    <path d="M286 472h45m-38-17 16-16 16 16m-32 34 16 16 16-16" stroke="#EAECE4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#DDD9C9">
+    <circle cx="600" cy="92" r="5"/><circle cx="1037" cy="326" r="5"/><circle cx="165" cy="331" r="4"/><circle cx="643" cy="563" r="5"/>
+  </g>
+  <text x="600" y="622" fill="#33181C" font-family="Arial,sans-serif" font-size="23" letter-spacing="6" text-anchor="middle">STAY CURIOUS. KEEP GROWING.</text>
+</svg>

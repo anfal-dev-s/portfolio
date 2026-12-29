@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="20" x2="1105" y2="655" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAECE4"/><stop offset="1" stop-color="#DDD9C9"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="410" y1="235" x2="802" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#796954"/><stop offset="1" stop-color="#49382F"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="325" y1="510" x2="871" y2="574" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#574638"/><stop offset=".5" stop-color="#796954"/><stop offset="1" stop-color="#49382F"/>
+    </linearGradient>
+    <filter id="shadow" x="230" y="145" width="760" height="480" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/><feOffset dy="17"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <ellipse cx="171" cy="101" rx="240" ry="133" fill="#EAECE4" fill-opacity=".05"/>
+  <ellipse cx="1040" cy="568" rx="267" ry="147" fill="#D5C9B6" fill-opacity=".3"/>
+  <path d="M246 411c94-123 190-128 284-59 106 78 205 41 361-123" stroke="#DDD9C9" stroke-opacity=".55" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 15"/>
+  <g filter="url(#shadow)">
+    <rect x="373" y="187" width="454" height="310" rx="30" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="5"/>
+    <rect x="391" y="205" width="418" height="268" rx="19" fill="url(#screen)"/>
+    <path d="M391 243h418" stroke="#DDD9C9" stroke-width="2"/>
+    <circle cx="415" cy="224" r="5" fill="#EAECE4"/><circle cx="433" cy="224" r="5" fill="#DDD9C9"/><circle cx="451" cy="224" r="5" fill="#6F5F4D"/>
+    <path d="m526 306-31 31 31 31m147-62 31 31-31 31m-43-72-23 82" stroke="#EAECE4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M329 505h542l52 41H277l52-41Z" fill="url(#shell)" stroke="#DDD9C9" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="544" y="515" width="112" height="10" rx="5" fill="#33181C"/>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="246" cy="411" r="28" fill="#6F5F4D" stroke="#EAECE4" stroke-width="6"/>
+    <circle cx="530" cy="352" r="28" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="6"/>
+    <circle cx="891" cy="229" r="28" fill="#6F5F4D" stroke="#EAECE4" stroke-width="6"/>
+  </g>
+  <text x="600" y="615" fill="#33181C" font-family="Arial,sans-serif" font-size="23" letter-spacing="6" text-anchor="middle">A JOURNEY OF CURIOSITY</text>
+</svg>

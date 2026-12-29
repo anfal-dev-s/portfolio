@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="88" y1="24" x2="1090" y2="651" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAECE4"/><stop offset="1" stop-color="#DDD9C9"/>
+    </linearGradient>
+    <linearGradient id="window" x1="286" y1="100" x2="904" y2="557" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#796954"/><stop offset="1" stop-color="#49382F"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="486" y1="219" x2="613" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAECE4"/><stop offset="1" stop-color="#DDD9C9"/>
+    </linearGradient>
+    <filter id="shadow" x="150" y="62" width="930" height="555" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="17"/><feOffset dy="17"/><feComponentTransfer><feFuncA type="linear" slope=".19"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <ellipse cx="172" cy="584" rx="248" ry="150" fill="#EAECE4" fill-opacity=".05"/>
+  <ellipse cx="1067" cy="82" rx="222" ry="139" fill="#D7CBB8" fill-opacity=".32"/>
+  <g filter="url(#shadow)">
+    <rect x="260" y="108" width="680" height="452" rx="34" fill="url(#window)" stroke="#DDD9C9" stroke-width="5"/>
+    <path d="M262 177h676" stroke="#DDD9C9" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="302" cy="143" r="7" fill="#EAECE4"/><circle cx="328" cy="143" r="7" fill="#DDD9C9"/><circle cx="354" cy="143" r="7" fill="#6F5F4D"/>
+    <rect x="290" y="204" width="142" height="326" rx="23" fill="#49382F"/>
+    <circle cx="360" cy="248" r="20" fill="#DDD9C9"/>
+    <path d="M326 296h68m-68 20h52M320 358h82m-82 24h60m-60 63h82m-82 24h60" stroke="#EAECE4" stroke-opacity=".76" stroke-width="7" stroke-linecap="round"/>
+    <rect x="454" y="204" width="448" height="152" rx="24" fill="#5C4B3D" stroke="#DDD9C9" stroke-width="3"/>
+    <rect x="482" y="229" width="132" height="102" rx="19" fill="#6F5F4D"/>
+    <circle cx="548" cy="267" r="24" fill="url(#avatar)"/>
+    <path d="M510 320c10-25 65-25 76 0" fill="#DDD9C9"/>
+    <path d="M642 241h218m-218 24h158m-158 24h189" stroke="#EAECE4" stroke-opacity=".76" stroke-width="8" stroke-linecap="round"/>
+    <rect x="454" y="382" width="210" height="148" rx="24" fill="#49382F" stroke="#DDD9C9" stroke-width="3"/>
+    <path d="M482 417h144m-144 22h111m-111 43h144m-144 22h86" stroke="#EAECE4" stroke-opacity=".76" stroke-width="7" stroke-linecap="round"/>
+    <rect x="686" y="382" width="216" height="148" rx="24" fill="#49382F" stroke="#DDD9C9" stroke-width="3"/>
+    <path d="M713 419h67m24 0h69m-160 24h139" stroke="#EAECE4" stroke-opacity=".76" stroke-width="7" stroke-linecap="round"/>
+    <rect x="713" y="468" width="143" height="36" rx="18" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="2"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="m980 306 105 99-50 4-25 47-30-150Z" fill="#DDD9C9" stroke="#EAECE4" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="212" cy="241" r="22" fill="#6F5F4D" stroke="#DDD9C9" stroke-width="5"/>
+    <path d="m202 241 7 7 14-16" stroke="#EAECE4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="600" y="617" fill="#33181C" font-family="Arial,sans-serif" font-size="23" letter-spacing="6" text-anchor="middle">DESIGNED FOR PEOPLE</text>
+</svg>
